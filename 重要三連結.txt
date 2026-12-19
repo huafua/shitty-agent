@@ -1,0 +1,9 @@
+DeepSeek 的《Super-agent 设计探索：迈向更自主的 Agent 系统》给出了一条重要的系统路线：Router 维护跨信道的连续交互，Worker 隔离并行执行具体任务；事件驱动让 Agent 主动工作；异步调用、状态与环境分离、Watchdog 支撑长期运行。
+
+https://mp.weixin.qq.com/s/zoS7GlReWPhfCjENGxXCdg
+
+
+Java 版 SuperAgent： https://github.com/oryx-labs/SuperAgent
+
+Python 版 SuperAgent： https://github.com/socutes/superagent-python
+
